@@ -1,0 +1,23 @@
+{
+  "name": "axis-trust",
+  "version": "1.1.0",
+  "description": "The official JavaScript/TypeScript client for AXIS — trust infrastructure for the agentic economy.",
+  "keywords": [
+    "ai",
+    "agents",
+    "trust",
+    "reputation",
+    "identity",
+    "agentic",
+    "scoring",
+    "verification",
+    "axis"
+  ],
+  "homepage": "https://axistrust.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leonidasesquire/axis-trust-npm.git"
+  },
+  "license": "MIT-0",
+  "author": "Leonidas Williamson <leonidas.esquire@gmail.com> (https://axistrust.io)"
+}
